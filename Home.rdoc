@@ -1,0 +1,7 @@
+= Problem 1
+
+Banking transactions are usually stored in chronological order, but most of the clients want the reports about their account sorted by check number.
+Numbers are assigned to checks in the ascending order and dealers convert them to cash with a little delay.
+Explain why sorting checks, stored by time of transaction, by their numbers is faster using Insertion sort tahn Quick sort.
+
+
